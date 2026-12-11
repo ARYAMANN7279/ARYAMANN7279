@@ -3,7 +3,7 @@
 Final-year undergraduate at **IIT Kanpur**: Aerospace Engineering, with minors in Machine Learning and Computer
 Systems. Software Engineering Intern at **Microsoft** in summer 2026, working on LLM inference infrastructure.
 
-I like building the systems around models and simulations: execution sandboxes, parallel code and neural PDE solvers.
+I like building the systems around models and simulations
 
 ## Open source
 
