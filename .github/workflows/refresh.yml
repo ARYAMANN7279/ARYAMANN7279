@@ -1,0 +1,33 @@
+name: Refresh profile images
+
+on:
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: main
+      - uses: actions/checkout@v4
+        with:
+          ref: output
+          path: output
+      - run: python3 main/generate.py live output
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if anything changed
+        working-directory: output
+        run: |
+          git config user.name "Aryamann Srivastava"
+          git config user.email "aryamannsr@gmail.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh profile images"
+          git push
