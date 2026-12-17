@@ -15,7 +15,10 @@ from datetime import datetime, timezone
 from html import escape
 
 USER = "ARYAMANN7279"
-SKIP_OWNERS = ["ARYAMANN7279", "aamirepe"]  # own repos and course team repos
+SKIP_OWNERS = ["ARYAMANN7279"]  # solo repos; team projects count
+TEAM_OWNER, TEAM_PUBLIC = "aamirepe", "aamirepe/Concord---CS455-Course-Project"
+PRIVATE_TEAM_PRS = 2  # merged in a private team repo that the Actions token cannot see
+LABELS = {TEAM_PUBLIC: "Concord (team project)"}
 
 THEMES = {
     "dark": dict(bg="#0b1120", panel="#111a2e", line="#23314f", text="#e6edf7", dim="#8b9ab8",
@@ -170,6 +173,9 @@ def fetch():
             break
         page += 1
     repos = Counter(p["repository_url"].split("/repos/")[1] for p in prs)
+    # once that repo goes public the search finds it, so stop adding it by hand
+    if not any(r.startswith(TEAM_OWNER + "/") and r != TEAM_PUBLIC for r in repos):
+        repos["private team project"] = PRIVATE_TEAM_PRS
     g = api("https://api.github.com/graphql", {"query": '''query($u:String!){user(login:$u){contributionsCollection{
       contributionCalendar{totalContributions weeks{contributionDays{contributionCount}}}}}}''',
                                                "variables": {"u": USER}})
@@ -178,7 +184,7 @@ def fetch():
 
 
 def stats(t, repos, cal):
-    items = [(str(sum(repos.values())), "pull requests merged"), (str(len(repos)), "open source projects"),
+    items = [(str(sum(repos.values())), "pull requests merged"), (str(len(repos)), "projects"),
              (f'{cal["totalContributions"]:,}', "contributions this year"), ("1630", "Codeforces rating")]
     o = []
     for i, (n, label) in enumerate(items):
@@ -197,12 +203,12 @@ def oss(t, repos):
     more = len(repos) - len(top)
     h = 88 + len(top) * 34 + (26 if more else 0)
     m = max(n for _, n in top)
-    o = [txt(30, 42, "Merged upstream", 20, t["text"], 650),
+    o = [txt(30, 42, "Merged", 20, t["text"], 650),
          txt(970, 42, "updated " + datetime.now(timezone.utc).strftime("%d %b %Y"), 13, t["dim"], anchor="end", cls="m")]
     for i, (name, n) in enumerate(top):
         y = 74 + i * 34
         bw = max(14, 590 * n / m)
-        o.append(txt(30, y + 14, name, 14.5, t["text"], cls="m"))
+        o.append(txt(30, y + 14, LABELS.get(name, name), 14.5, t["text"], cls="m"))
         o.append(f'<rect x="330" y="{y}" width="{bw:.0f}" height="19" rx="6" fill="{t["a"] if name.startswith("theochem/") else t["b"]}" '
                  f'class="bar" style="animation-delay:{i * .12:.2f}s"/>')
         o.append(txt(342 + bw, y + 15, str(n), 14, t["dim"], 600))
@@ -244,7 +250,7 @@ def main():
                 files[f"{slug}-{n}.svg"] = card(t, *rest)
     else:
         repos, cal = fetch()
-        if not repos:
+        if set(repos) <= {"private team project"}:
             raise SystemExit("no merged PRs returned, keeping the old images")
         for n, t in THEMES.items():
             files[f"stats-{n}.svg"] = stats(t, repos, cal)
