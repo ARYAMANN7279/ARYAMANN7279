@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="mailto:aryamanns23@iitk.ac.in"><img src="https://img.shields.io/badge/Email-0284c7?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3AARYAMANN7279+is%3Amerged+-user%3AARYAMANN7279+-user%3Aaamirepe"><img src="https://img.shields.io/badge/Merged_PRs-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3AARYAMANN7279+is%3Amerged+-user%3AARYAMANN7279"><img src="https://img.shields.io/badge/Merged_PRs-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests"></a>
 </p>
 
 I like building the systems around models and simulations. Last summer I was a Software Engineering Intern at **Microsoft** working on LLM inference infrastructure. Right now I work on neural PDE surrogates for fluid flow and fix bugs in scientific open source software.
@@ -26,7 +26,7 @@ I like building the systems around models and simulations. Last summer I was a S
 
 Also a [collaborative code execution and debugging platform](https://github.com/ARYAMANN7279/CS455-Project) built with my team.
 
-### Open source
+### Merged pull requests
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/output/oss-dark.svg">
