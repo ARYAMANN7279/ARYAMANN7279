@@ -1,9 +1,9 @@
-name: Refresh profile images
+name: Profile stats
 
 on:
   schedule:
     # GitHub delays or drops scheduled runs, so ask often. It only commits when something changed.
-    - cron: "7,37 * * * *"
+    - cron: "13,43 * * * *"
   workflow_dispatch:
 
 permissions:
