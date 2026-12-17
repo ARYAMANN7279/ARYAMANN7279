@@ -2,15 +2,20 @@ name: Refresh profile images
 
 on:
   schedule:
-    - cron: "23 1 * * *"
+    # GitHub delays or drops scheduled runs, so ask often. It only commits when something changed.
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: refresh-profile
+
 jobs:
   draw:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,4 +35,4 @@ jobs:
           git add -A
           git diff --cached --quiet && exit 0
           git commit -m "Refresh profile images"
-          git push
+          git push || { git pull --rebase -X theirs origin output && git push; }
