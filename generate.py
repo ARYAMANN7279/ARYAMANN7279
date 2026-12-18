@@ -18,7 +18,7 @@ USER = "ARYAMANN7279"
 SKIP_OWNERS = ["ARYAMANN7279"]  # solo repos; team projects count
 TEAM_OWNER, TEAM_PUBLIC = "aamirepe", "aamirepe/Concord---CS455-Course-Project"
 PRIVATE_TEAM_PRS = 2  # merged in a private team repo that the Actions token cannot see
-LABELS = {TEAM_PUBLIC: "Concord (team project)"}
+LABELS = {TEAM_PUBLIC: "Concord"}
 
 THEMES = {
     "dark": dict(bg="#0b1120", panel="#111a2e", line="#23314f", text="#e6edf7", dim="#8b9ab8",
