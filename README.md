@@ -4,8 +4,8 @@
 </picture>
 
 <p align="center">
-  <a href="mailto:aryamanns23@iitk.ac.in"><img src="https://img.shields.io/badge/Email-0284c7?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3AARYAMANN7279+is%3Amerged+-user%3AARYAMANN7279"><img src="https://img.shields.io/badge/Merged_PRs-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests"></a>
+  <a href="mailto:aryamanns23@iitk.ac.in"><img src="https://img.shields.io/badge/Email-13795b?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3AARYAMANN7279+is%3Amerged+-user%3AARYAMANN7279"><img src="https://img.shields.io/badge/Merged_PRs-2f2f2f?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests"></a>
 </p>
 
 I like building the systems around models and simulations. Last summer I was a Software Engineering Intern at **Microsoft** working on LLM inference infrastructure. Right now I work on neural PDE surrogates for fluid flow and fix bugs in scientific open source software.

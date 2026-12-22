@@ -21,12 +21,12 @@ PRIVATE_TEAM_PRS = 2  # merged in a private team repo that the Actions token can
 LABELS = {TEAM_PUBLIC: "Concord"}
 
 THEMES = {
-    "dark": dict(bg="#0b1120", panel="#111a2e", line="#23314f", text="#e6edf7", dim="#8b9ab8",
-                 a="#38bdf8", b="#f59e0b", c="#34d399",
-                 cells=["#16213a", "#0c4a6e", "#0369a1", "#0ea5e9", "#7dd3fc"]),
-    "light": dict(bg="#f8fafc", panel="#ffffff", line="#dbe3ef", text="#0f172a", dim="#5b6b88",
-                  a="#0284c7", b="#d97706", c="#059669",
-                  cells=["#e9eff8", "#bae6fd", "#7dd3fc", "#38bdf8", "#0369a1"]),
+    "dark": dict(bg="#171717", panel="#1f1f1f", line="#2e2e2e", text="#ededed", dim="#a3a3a3",
+                 a="#4cc79a", b="#e39a5b", c="#cbbf9a",
+                 cells=["#262626", "#1d4a3a", "#22704f", "#3aa57a", "#7fd8b0"]),
+    "light": dict(bg="#fbfbfa", panel="#ffffff", line="#e5e5e2", text="#1f1f1f", dim="#5e5e5e",
+                  a="#13795b", b="#b35c1e", c="#7a6a3a",
+                  cells=["#ededeb", "#c6e6d5", "#8acdaa", "#3a9d72", "#13795b"]),
 }
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
