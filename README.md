@@ -24,7 +24,7 @@ I like building the systems around models and simulations. Last summer I was a S
   <a href="https://github.com/ARYAMANN7279/CS633-Parallel-Computing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/haloflow-dark.svg"><img src="assets/haloflow-light.svg" width="49%" alt="Distributed 3-D stencil computation in C with MPI"></picture></a>
 </p>
 
-I also built a [collaborative code execution and debugging platform](https://github.com/ARYAMANN7279/CS455-Project) as a team project.
+I also built a [collaborative code execution and debugging platform](https://github.com/ARYAMANN7279/CS455-Project) using CRDT and WebSockets.
 
 ### Merged pull requests
 
