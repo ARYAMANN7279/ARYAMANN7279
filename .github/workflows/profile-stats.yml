@@ -36,3 +36,16 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Refresh profile images"
           git push || { git pull --rebase -X theirs origin output && git push; }
+      # Point the README at the new output commit, so browsers and GitHub's image
+      # cache load the new images instead of an old copy of the same address.
+      # Committed as the Actions bot, so these commits are not counted as contributions.
+      - name: Pin README images to the new commit
+        working-directory: main
+        run: |
+          sha=$(git -C ../output rev-parse HEAD)
+          sed -E -i "s#(raw\.githubusercontent\.com/ARYAMANN7279/ARYAMANN7279/)(output|[0-9a-f]{40})/#\1${sha}/#g" README.md
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Point profile images at ${sha:0:7}"
+          git push || { git pull --rebase origin main && git push; }
