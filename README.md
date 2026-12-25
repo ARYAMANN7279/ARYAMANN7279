@@ -8,7 +8,7 @@
   <a href="https://github.com/pulls?q=is%3Apr+author%3AARYAMANN7279+is%3Amerged+-user%3AARYAMANN7279"><img src="https://img.shields.io/badge/Merged_PRs-2f2f2f?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests"></a>
 </p>
 
-I like building the systems around models and simulations. Last summer I was a Software Engineering Intern at **Microsoft** working on LLM inference infrastructure. Right now I work on neural PDE surrogates for fluid flow and fix bugs in scientific open source software.
+I like building the systems around models and simulations. Last summer I was a Software Engineering Intern at **Microsoft** working on LLM inference infrastructure. Right now I work on neural PDE surrogates for fluid flow and fix bugs in scientific and Bitcoin open source software.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/output/stats-dark.svg">
@@ -25,6 +25,16 @@ I like building the systems around models and simulations. Last summer I was a S
 </p>
 
 I also built a [collaborative code execution and debugging platform](https://github.com/ARYAMANN7279/CS455-Project) using CRDT and WebSockets.
+
+### Bitcoin
+
+I contribute to [bitcoinfuzz](https://github.com/bitcoinfuzz/bitcoinfuzz), a differential fuzzer that runs Bitcoin and Lightning implementations side by side, and send fixes to other Bitcoin projects. I am also building five Bitcoin projects.
+
+- **[ChainLens](https://github.com/ARYAMANN7279/ChainLens)** transaction and block engine with a Script interpreter, every sighash type including Taproot, and a web debugger
+- **[CoinSmith](https://github.com/ARYAMANN7279/CoinSmith)** wallet with Branch and Bound coin selection, a safe PSBT builder, descriptors and 2-of-3 multisig
+- **[BlockMiner](https://github.com/ARYAMANN7279/BlockMiner)** mempool and block template builder with ancestor fee rate selection, mining and header chain checks
+- **[Sherlock](https://github.com/ARYAMANN7279/Sherlock)** chain analysis with privacy heuristics, address clustering and BIP352 silent payments
+- **[LNLab](https://github.com/ARYAMANN7279/LNLab)** Lightning toolkit with BOLT11 invoices, Sphinx onion routing and BOLT3 commitment transactions
 
 ### Merged pull requests
 
