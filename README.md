@@ -11,8 +11,8 @@
 I like building the systems around models and simulations. Last summer I was a Software Engineering Intern at **Microsoft** working on LLM inference infrastructure. Right now I work on neural PDE surrogates for fluid flow and fix bugs in scientific open source software.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/fe00ef0ce40f5f7fcefde5196782bdc0c95cbd7b/stats-dark.svg">
-  <img src="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/fe00ef0ce40f5f7fcefde5196782bdc0c95cbd7b/stats-light.svg" width="100%" alt="My GitHub stats. Updated daily.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/8f01e90b952e62429ea2cc96bda00a705708a40f/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/8f01e90b952e62429ea2cc96bda00a705708a40f/stats-light.svg" width="100%" alt="My GitHub stats. Updated daily.">
 </picture>
 
 ### Selected work
@@ -29,8 +29,8 @@ I also built a [collaborative code execution and debugging platform](https://git
 ### Merged pull requests
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/fe00ef0ce40f5f7fcefde5196782bdc0c95cbd7b/oss-dark.svg">
-  <img src="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/fe00ef0ce40f5f7fcefde5196782bdc0c95cbd7b/oss-light.svg" width="100%" alt="Merged pull requests per project. Updated daily.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/8f01e90b952e62429ea2cc96bda00a705708a40f/oss-dark.svg">
+  <img src="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/8f01e90b952e62429ea2cc96bda00a705708a40f/oss-light.svg" width="100%" alt="Merged pull requests per project. Updated daily.">
 </picture>
 
 ### Toolbox
@@ -43,6 +43,6 @@ C · C++ · Python · TypeScript · JavaScript · SQL · MATLAB · PyTorch · JA
 - JEE Advanced 2023 AIR 7279 (yes that's where the handle comes from)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/fe00ef0ce40f5f7fcefde5196782bdc0c95cbd7b/flight-dark.svg">
-  <img src="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/fe00ef0ce40f5f7fcefde5196782bdc0c95cbd7b/flight-light.svg" width="100%" alt="A plane flying under my contribution graph for the last year. Updated daily.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/8f01e90b952e62429ea2cc96bda00a705708a40f/flight-dark.svg">
+  <img src="https://raw.githubusercontent.com/ARYAMANN7279/ARYAMANN7279/8f01e90b952e62429ea2cc96bda00a705708a40f/flight-light.svg" width="100%" alt="A plane flying under my contribution graph for the last year. Updated daily.">
 </picture>
